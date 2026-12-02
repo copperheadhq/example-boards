@@ -1,0 +1,64 @@
+{
+  "boards": [
+    {
+      "id": "openevse-plus",
+      "name": "OpenEVSE Plus v6.5.1",
+      "maker": "OpenEVSE",
+      "upstream": "https://github.com/OpenEVSE/OpenEVSE_PLUS",
+      "commit": "36abfe2cfb95c7b80b22b3f91f8e871537d80b83",
+      "path": "OpenEVSE_PLUS_v6.5.1_6Layer",
+      "hardwareLicence": "CC-BY-SA-3.0",
+      "licenceSource": "README.md: \"License CC BY-SA 3.0\" (the repository has no licence file)"
+    },
+    {
+      "id": "moteus-x1",
+      "name": "moteus x1",
+      "maker": "mjbots",
+      "upstream": "https://github.com/mjbots/moteus",
+      "commit": "b5d5a423aafc0d4119971c9a73a152c161e7e44f",
+      "path": "hw/x1",
+      "hardwareLicence": "Apache-2.0",
+      "licenceSource": "README.md: \"All files contained in this repository, unless otherwise noted, are available under an Apache 2.0 License\", and LICENSE"
+    },
+    {
+      "id": "bms-c1",
+      "name": "BMS C1",
+      "maker": "Libre Solar",
+      "upstream": "https://github.com/LibreSolar/bms-c1",
+      "commit": "0ca09706f49906bdc73f6ccf99635de349d47474",
+      "path": "kicad",
+      "hardwareLicence": "CERN-OHL-W-2.0",
+      "licenceSource": "README.md: \"The hardware is licensed under the CERN Open Hardware Licence Version 2 - Weakly Reciprocal\", and LICENCE"
+    },
+    {
+      "id": "healthypi-move",
+      "name": "HealthyPi Move",
+      "maker": "Protocentral",
+      "upstream": "https://github.com/Protocentral/healthypi-move-hw",
+      "commit": "1864017a040fb10afd193c221fbaeccfdec975e9",
+      "path": "pcbs/main board/kicad_pc_healthypi_move_nRF5340_v12",
+      "hardwareLicence": "CERN-OHL-P-2.0",
+      "licenceSource": "README.md: \"All hardware designs are released under the CERN-OHL-P v2 license\" (LICENSE, MIT, covers the software)"
+    },
+    {
+      "id": "hackrf-one",
+      "name": "HackRF One",
+      "maker": "Great Scott Gadgets",
+      "upstream": "https://github.com/greatscottgadgets/hackrf",
+      "commit": "468c5d93b66032c892c95bbf9ff15ff1b803e84f",
+      "path": "hardware/hackrf-one",
+      "hardwareLicence": "CERN-OHL-P-2.0",
+      "licenceSource": "hardware/hackrf-one/LICENSE: CERN Open Hardware Licence Version 2 - Permissive (COPYING, GPL-2.0, covers the software)"
+    },
+    {
+      "id": "esp32-c3-devkit-lipo",
+      "name": "ESP32-C3-DevKit-Lipo",
+      "maker": "Olimex",
+      "upstream": "https://github.com/OLIMEX/ESP32-C3-DevKit-Lipo",
+      "commit": "5d93e79d46cf3b05782d9fe0f95a8a2e1ca6abbe",
+      "path": "HARDWARE/ESP32-C3-DevKit-Lipo_Rev_D",
+      "hardwareLicence": "CERN-OHL-S-2.0",
+      "licenceSource": "README.md: \"Hardware is released under CERN Open Hardware Licence Version 2 - Strongly Reciprocal\" (LICENSE, GPL-3.0, covers the software)"
+    }
+  ]
+}
