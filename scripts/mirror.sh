@@ -4,7 +4,8 @@
 #   scripts/mirror.sh <id>      one board
 #   scripts/mirror.sh --all     every board
 #
-# The folder is copied exactly as GitHub's archive of that commit holds it:
+# The folder is copied exactly as GitHub's archive of that commit holds it,
+# less any empty folder, which git cannot hold:
 # nothing is added, removed or edited. Licences and attribution live beside
 # design/, never inside it. Needs bash, curl, jq and unzip.
 set -euo pipefail
@@ -34,6 +35,9 @@ mirror() {
   rm -rf "$root/$id/design"
   mkdir -p "$root/$id"
   cp -R "$src" "$root/$id/design"
+  # git cannot hold an empty folder (an unfetched submodule shows as one), so
+  # drop them here too and the working tree matches what a clone holds
+  find "$root/$id/design" -depth -type d -empty -delete
   echo "mirror: $id <- $owner_repo@${commit:0:12}:$path ($(find "$root/$id/design" -type f | wc -l | tr -d ' ') files)"
 }
 

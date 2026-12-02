@@ -30,6 +30,8 @@ scripts/check.sh      proves every design/ is byte-identical to upstream
 
 `design/` holds only the maker's files. Nothing copperhead writes goes inside it, so what the console imports is exactly what the maker published. The licences and notices sit beside it, in `<id>/licenses/`.
 
+The one difference git forces is that an empty folder cannot be stored. BMS C1's `kicad/` has three git submodules (`espressif-libraries`, `libresolar-footprints`, `libresolar-symbols`), which GitHub's archive gives as empty folders. They are absent here. The console imports files only, so the import is the same either way. When the mirror was made, the import plan of every board (files, paths, sizes and chosen project) was checked to be identical whether read from upstream or from here.
+
 ## How the console uses this
 
 The console's catalogue (`lib/imports/examples.ts` in copperhead-cloud) links each example to one folder in this repository, pinned to a full commit of this repository:
