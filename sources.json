@@ -8,7 +8,8 @@
       "commit": "36abfe2cfb95c7b80b22b3f91f8e871537d80b83",
       "path": "OpenEVSE_PLUS_v6.5.1_6Layer",
       "hardwareLicence": "CC-BY-SA-3.0",
-      "licenceSource": "README.md: \"License CC BY-SA 3.0\" (the repository has no licence file)"
+      "licenceSource": "README.md: \"License CC BY-SA 3.0\" (the repository has no licence file)",
+      "use": "console"
     },
     {
       "id": "moteus-x1",
@@ -18,7 +19,8 @@
       "commit": "b5d5a423aafc0d4119971c9a73a152c161e7e44f",
       "path": "hw/x1",
       "hardwareLicence": "Apache-2.0",
-      "licenceSource": "README.md: \"All files contained in this repository, unless otherwise noted, are available under an Apache 2.0 License\", and LICENSE"
+      "licenceSource": "README.md: \"All files contained in this repository, unless otherwise noted, are available under an Apache 2.0 License\", and LICENSE",
+      "use": "console"
     },
     {
       "id": "bms-c1",
@@ -28,7 +30,8 @@
       "commit": "0ca09706f49906bdc73f6ccf99635de349d47474",
       "path": "kicad",
       "hardwareLicence": "CERN-OHL-W-2.0",
-      "licenceSource": "README.md: \"The hardware is licensed under the CERN Open Hardware Licence Version 2 - Weakly Reciprocal\", and LICENCE"
+      "licenceSource": "README.md: \"The hardware is licensed under the CERN Open Hardware Licence Version 2 - Weakly Reciprocal\", and LICENCE",
+      "use": "console"
     },
     {
       "id": "healthypi-move",
@@ -38,7 +41,8 @@
       "commit": "1864017a040fb10afd193c221fbaeccfdec975e9",
       "path": "pcbs/main board/kicad_pc_healthypi_move_nRF5340_v12",
       "hardwareLicence": "CERN-OHL-P-2.0",
-      "licenceSource": "README.md: \"All hardware designs are released under the CERN-OHL-P v2 license\" (LICENSE, MIT, covers the software)"
+      "licenceSource": "README.md: \"All hardware designs are released under the CERN-OHL-P v2 license\" (LICENSE, MIT, covers the software)",
+      "use": "console"
     },
     {
       "id": "hackrf-one",
@@ -48,7 +52,8 @@
       "commit": "468c5d93b66032c892c95bbf9ff15ff1b803e84f",
       "path": "hardware/hackrf-one",
       "hardwareLicence": "CERN-OHL-P-2.0",
-      "licenceSource": "hardware/hackrf-one/LICENSE: CERN Open Hardware Licence Version 2 - Permissive (COPYING, GPL-2.0, covers the software)"
+      "licenceSource": "hardware/hackrf-one/LICENSE: CERN Open Hardware Licence Version 2 - Permissive (COPYING, GPL-2.0, covers the software)",
+      "use": "console"
     },
     {
       "id": "esp32-c3-devkit-lipo",
@@ -58,7 +63,96 @@
       "commit": "5d93e79d46cf3b05782d9fe0f95a8a2e1ca6abbe",
       "path": "HARDWARE/ESP32-C3-DevKit-Lipo_Rev_D",
       "hardwareLicence": "CERN-OHL-S-2.0",
-      "licenceSource": "README.md: \"Hardware is released under CERN Open Hardware Licence Version 2 - Strongly Reciprocal\" (LICENSE, GPL-3.0, covers the software)"
+      "licenceSource": "README.md: \"Hardware is released under CERN Open Hardware Licence Version 2 - Strongly Reciprocal\" (LICENSE, GPL-3.0, covers the software)",
+      "use": "console"
+    },
+    {
+      "id": "kitherm-lm1117-to252",
+      "name": "LM1117 TO-252 copper-area study",
+      "maker": "Samer Aldhaher (KiTherm)",
+      "upstream": "https://github.com/samerps/KiTherm",
+      "commit": "c986380b16ad3216c14c4fa6d2ccd323e8457038",
+      "path": "case_studies/lm1117_to252",
+      "hardwareLicence": "GPL-3.0-or-later",
+      "licenceSource": "LICENSE: GNU General Public License v3; README.md: \"GPL-3.0-or-later\"; THIRD_PARTY.md names the KiCad library 3D models and footprints embedded in some boards (CC-BY-SA-4.0 with the KiCad library exception)",
+      "use": "simulation"
+    },
+    {
+      "id": "kitherm-thinpak8x8",
+      "name": "Infineon ThinPAK 8x8 via study",
+      "maker": "Samer Aldhaher (KiTherm)",
+      "upstream": "https://github.com/samerps/KiTherm",
+      "commit": "c986380b16ad3216c14c4fa6d2ccd323e8457038",
+      "path": "case_studies/infineon_thinpak8x8",
+      "hardwareLicence": "GPL-3.0-or-later",
+      "licenceSource": "LICENSE: GNU General Public License v3; README.md: \"GPL-3.0-or-later\"; THIRD_PARTY.md names the KiCad library 3D models and footprints embedded in some boards (CC-BY-SA-4.0 with the KiCad library exception)",
+      "use": "simulation"
+    },
+    {
+      "id": "kitherm-nexperia-an50019",
+      "name": "Nexperia AN50019 LFPAK study",
+      "maker": "Samer Aldhaher (KiTherm)",
+      "upstream": "https://github.com/samerps/KiTherm",
+      "commit": "c986380b16ad3216c14c4fa6d2ccd323e8457038",
+      "path": "case_studies/nexperia_an50019",
+      "hardwareLicence": "GPL-3.0-or-later",
+      "licenceSource": "LICENSE: GNU General Public License v3; README.md: \"GPL-3.0-or-later\"; THIRD_PARTY.md names the KiCad library 3D models and footprints embedded in some boards (CC-BY-SA-4.0 with the KiCad library exception)",
+      "use": "simulation"
+    },
+    {
+      "id": "kitherm-gn005-gs66508p",
+      "name": "GaN Systems GN005 thermal-via study",
+      "maker": "Samer Aldhaher (KiTherm)",
+      "upstream": "https://github.com/samerps/KiTherm",
+      "commit": "c986380b16ad3216c14c4fa6d2ccd323e8457038",
+      "path": "case_studies/gn005_gs66508p",
+      "hardwareLicence": "GPL-3.0-or-later",
+      "licenceSource": "LICENSE: GNU General Public License v3; README.md: \"GPL-3.0-or-later\"; THIRD_PARTY.md names the KiCad library 3D models and footprints embedded in some boards (CC-BY-SA-4.0 with the KiCad library exception)",
+      "use": "simulation"
+    },
+    {
+      "id": "kitherm-ti-an1520-htssop",
+      "name": "TI AN-1520 HTSSOP study",
+      "maker": "Samer Aldhaher (KiTherm)",
+      "upstream": "https://github.com/samerps/KiTherm",
+      "commit": "c986380b16ad3216c14c4fa6d2ccd323e8457038",
+      "path": "case_studies/ti_an1520_htssop",
+      "hardwareLicence": "GPL-3.0-or-later",
+      "licenceSource": "LICENSE: GNU General Public License v3; README.md: \"GPL-3.0-or-later\"; THIRD_PARTY.md names the KiCad library 3D models and footprints embedded in some boards (CC-BY-SA-4.0 with the KiCad library exception)",
+      "use": "simulation"
+    },
+    {
+      "id": "kitherm-buck-dcdc",
+      "name": "KiTherm buck DC-DC",
+      "maker": "Samer Aldhaher (KiTherm)",
+      "upstream": "https://github.com/samerps/KiTherm",
+      "commit": "c986380b16ad3216c14c4fa6d2ccd323e8457038",
+      "path": "examples/buck_dcdc",
+      "hardwareLicence": "GPL-3.0-or-later",
+      "licenceSource": "LICENSE: GNU General Public License v3; README.md: \"GPL-3.0-or-later\"; THIRD_PARTY.md names the KiCad library 3D models and footprints embedded in some boards (CC-BY-SA-4.0 with the KiCad library exception)",
+      "use": "simulation"
+    },
+    {
+      "id": "kitherm-mhz-inverter",
+      "name": "KiTherm MHz inverter",
+      "maker": "Samer Aldhaher (KiTherm)",
+      "upstream": "https://github.com/samerps/KiTherm",
+      "commit": "c986380b16ad3216c14c4fa6d2ccd323e8457038",
+      "path": "examples/mhz_inverter",
+      "hardwareLicence": "GPL-3.0-or-later",
+      "licenceSource": "LICENSE: GNU General Public License v3; README.md: \"GPL-3.0-or-later\"; THIRD_PARTY.md names the KiCad library 3D models and footprints embedded in some boards (CC-BY-SA-4.0 with the KiCad library exception)",
+      "use": "simulation"
+    },
+    {
+      "id": "bms-c1-v0.3.3",
+      "name": "BMS C1 v0.3.3",
+      "maker": "Libre Solar",
+      "upstream": "https://github.com/LibreSolar/bms-c1",
+      "commit": "b7895e0fe39fa203ef21a05e899bce7c4bfe8ab3",
+      "path": "kicad",
+      "hardwareLicence": "CERN-OHL-W-2.0",
+      "licenceSource": "README.md: \"The hardware is licensed under the CERN Open Hardware Licence Version 2 - Weakly Reciprocal\", and LICENCE",
+      "use": "simulation"
     }
   ]
 }

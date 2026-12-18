@@ -1,10 +1,13 @@
 # example-boards
 
-Published open-hardware KiCad designs that the [copperhead](https://copperhead.sh) console offers as **Example boards** on its start board, so someone without a design of their own can try importing and verifying one.
+Published open-hardware KiCad designs, kept for two uses:
 
-Every design here was made by someone else and is copied without changes from the maker's own repository, at a pinned commit, under the maker's licence. copperhead did not make these boards and claims nothing in them. The copy exists so the console imports from a repository copperhead controls: if an upstream repository is renamed, made private, deleted or rewritten, the examples keep working.
+- **Example boards** that the [copperhead](https://copperhead.sh) console offers on its start board, so someone without a design of their own can try importing and verifying one.
+- **Golden boards** for copperhead's simulations: designs with a published answer (a datasheet figure, an application note's measurement, a test report) that a thermal or other simulation run is checked against. The console does not offer these.
 
-## The boards
+Every design here was made by someone else and is copied without changes from the maker's own repository, at a pinned commit, under the maker's licence. copperhead did not make these boards and claims nothing in them. The copy exists so the console and the simulation runs read from a repository copperhead controls: if an upstream repository is renamed, made private, deleted or rewritten, the examples and the golden runs keep working.
+
+## Example boards
 
 | Board | Made by | Sector | Hardware licence | Upstream at the pinned commit |
 | --- | --- | --- | --- | --- |
@@ -17,10 +20,25 @@ Every design here was made by someone else and is copied without changes from th
 
 The licence shown is the one the maker states for the **hardware**. Where a repository also carries a software licence (HackRF One's GPL-2.0 `COPYING`, HealthyPi Move's MIT `LICENSE`, Olimex's GPL-3.0 `LICENSE`), that file is kept in the board's `licenses/` but does not cover the design. Each board's README quotes where its licence is stated.
 
+## Golden boards
+
+| Board | Made by | Checked against | Hardware licence | Upstream at the pinned commit |
+| --- | --- | --- | --- | --- |
+| [LM1117 TO-252 copper-area study](kitherm-lm1117-to252/) | Samer Aldhaher (KiTherm) | LM1117 datasheet: TO-252 θJA against copper area | `GPL-3.0-or-later` | [`samerps/KiTherm@c986380`](https://github.com/samerps/KiTherm/tree/c986380b16ad3216c14c4fa6d2ccd323e8457038/case_studies/lm1117_to252) |
+| [Infineon ThinPAK 8x8 via study](kitherm-thinpak8x8/) | Samer Aldhaher (KiTherm) | Infineon AN_201708_PL52_023 | `GPL-3.0-or-later` | [`samerps/KiTherm@c986380`](https://github.com/samerps/KiTherm/tree/c986380b16ad3216c14c4fa6d2ccd323e8457038/case_studies/infineon_thinpak8x8) |
+| [Nexperia AN50019 LFPAK study](kitherm-nexperia-an50019/) | Samer Aldhaher (KiTherm) | Nexperia AN50019 | `GPL-3.0-or-later` | [`samerps/KiTherm@c986380`](https://github.com/samerps/KiTherm/tree/c986380b16ad3216c14c4fa6d2ccd323e8457038/case_studies/nexperia_an50019) |
+| [GaN Systems GN005 thermal-via study](kitherm-gn005-gs66508p/) | Samer Aldhaher (KiTherm) | GaN Systems GN005 | `GPL-3.0-or-later` | [`samerps/KiTherm@c986380`](https://github.com/samerps/KiTherm/tree/c986380b16ad3216c14c4fa6d2ccd323e8457038/case_studies/gn005_gs66508p) |
+| [TI AN-1520 HTSSOP study](kitherm-ti-an1520-htssop/) | Samer Aldhaher (KiTherm) | TI AN-1520 (SNVA183B) | `GPL-3.0-or-later` | [`samerps/KiTherm@c986380`](https://github.com/samerps/KiTherm/tree/c986380b16ad3216c14c4fa6d2ccd323e8457038/case_studies/ti_an1520_htssop) |
+| [KiTherm buck DC-DC](kitherm-buck-dcdc/) | Samer Aldhaher (KiTherm) | KiTherm's published rise, 55 K | `GPL-3.0-or-later` | [`samerps/KiTherm@c986380`](https://github.com/samerps/KiTherm/tree/c986380b16ad3216c14c4fa6d2ccd323e8457038/examples/buck_dcdc) |
+| [KiTherm MHz inverter](kitherm-mhz-inverter/) | Samer Aldhaher (KiTherm) | KiTherm's published rise, 45 K | `GPL-3.0-or-later` | [`samerps/KiTherm@c986380`](https://github.com/samerps/KiTherm/tree/c986380b16ad3216c14c4fa6d2ccd323e8457038/examples/mhz_inverter) |
+| [BMS C1 v0.3.3](bms-c1-v0.3.3/) | Libre Solar | Its v0.3 test report: 69 A, shunt at 45.6 °C | `CERN-OHL-W-2.0` | [`LibreSolar/bms-c1@b7895e0`](https://github.com/LibreSolar/bms-c1/tree/b7895e0fe39fa203ef21a05e899bce7c4bfe8ab3/kicad) |
+
+KiTherm's case-study boards are drawn by KiTherm from the vendors' published figures and tables; no vendor design files are in them. Some embed KiCad library 3D models and footprints (CC-BY-SA-4.0 with the KiCad library exception), and the buck DC-DC board embeds its parts' manufacturers' models. KiTherm's `THIRD_PARTY.md`, kept in each board's `licenses/`, says which. Each case study's `reference.json` holds the published numbers a run is checked against.
+
 ## Layout
 
 ```
-sources.json          every board: id, name, maker, upstream, commit, folder, licence
+sources.json          every board: id, name, maker, upstream, commit, folder, licence, use
 scripts/mirror.sh     rebuilds a board's design/ from sources.json
 scripts/check.sh      proves every design/ is byte-identical to upstream
 <id>/README.md        where the board came from, who made it, its licence
@@ -28,7 +46,7 @@ scripts/check.sh      proves every design/ is byte-identical to upstream
 <id>/design/          the upstream folder at the pinned commit, unchanged
 ```
 
-`design/` holds only the maker's files. Nothing copperhead writes goes inside it, so what the console imports is exactly what the maker published. The licences and notices sit beside it, in `<id>/licenses/`.
+`design/` holds only the maker's files. Nothing copperhead writes goes inside it, so what the console imports and a simulation reads is exactly what the maker published. The licences and notices sit beside it, in `<id>/licenses/`.
 
 The one difference git forces is that an empty folder cannot be stored. BMS C1's `kicad/` has three git submodules (`espressif-libraries`, `libresolar-footprints`, `libresolar-symbols`), which GitHub's archive gives as empty folders. They are absent here. The console imports files only, so the import is the same either way. When the mirror was made, the import plan of every board (files, paths, sizes and chosen project) was checked to be identical whether read from upstream or from here.
 
@@ -47,11 +65,11 @@ An example's Import fills the import form with that link, and nothing is fetched
 Requires `bash`, `curl`, `jq` and `unzip`.
 
 **Add a board.**
-1. Add its entry to `sources.json`, with a full 40-character commit and the folder holding its `.kicad_pro`. The `hardwareLicence` must be the licence the maker states for the hardware, as an SPDX id, and `licenceSource` must quote where it is stated.
+1. Add its entry to `sources.json`, with a full 40-character commit, the folder holding its board, and `use`: `console` for an example board, `simulation` for a golden board. The `hardwareLicence` must be the licence the maker states for the hardware, as an SPDX id, and `licenceSource` must quote where it is stated.
 2. Run `scripts/mirror.sh <id>`.
 3. Create `<id>/licenses/` with the upstream licence files and README, copied verbatim. If the repository only names its hardware licence, add that licence's text from the [SPDX licence list](https://github.com/spdx/license-list-data/tree/main/text).
 4. Write `<id>/README.md` following an existing one.
-5. Add a row to the table above.
+5. Add a row to the table for its use above.
 6. Run `scripts/check.sh`.
 
 **Move a board to a newer upstream commit.**
